@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Library manifest for libwebp-kmp-android-jvm. Carries only the per-ABI
+  libwebp_jni.so; consumers add their own application manifest/activity.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" />
